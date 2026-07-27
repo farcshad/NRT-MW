@@ -1,0 +1,13 @@
+{
+  "format_version": "nrt-mw-episode-v1",
+  "generation": {
+    "attempts": 109,
+    "rejections": {
+      "duplicate option": 2,
+      "literal_copy_succeeds": 7
+    },
+    "requested": 100,
+    "retained": 100
+  },
+  "generator_version": "0.1.0"
+}

@@ -1,0 +1,108 @@
+{
+  "ambiguous_options": 0,
+  "answer_position_distribution": {
+    "0": 17,
+    "1": 17,
+    "2": 17,
+    "3": 17,
+    "4": 16,
+    "5": 16
+  },
+  "distractor_failure_distribution": {
+    "insufficient_combined_effect": 100,
+    "invalid_path": 100,
+    "literal_copy_failure": 100,
+    "synchronization_failure": 100,
+    "unsafe_magnitude": 100
+  },
+  "duplicate_symbolic_instances": 0,
+  "errors": [],
+  "generation_rejection_statistics": {
+    "attempts": 109,
+    "rejections": {
+      "duplicate option": 2,
+      "literal_copy_succeeds": 7
+    },
+    "requested": 100,
+    "retained": 100
+  },
+  "literal_source_copy_success_percentage": 0.0,
+  "ok": true,
+  "paired_condition_target_equality_failures": 0,
+  "parameter_distributions": {
+    "intermediate_safety_limit": {
+      "1": 58,
+      "2": 108,
+      "3": 116,
+      "4": 66,
+      "5": 50
+    },
+    "irrelevant_fact_count": {
+      "0": 34,
+      "1": 29,
+      "2": 37
+    },
+    "path_capacity": {
+      "1": 7,
+      "10": 7,
+      "11": 2,
+      "12": 1,
+      "2": 33,
+      "3": 60,
+      "4": 78,
+      "5": 82,
+      "6": 61,
+      "7": 36,
+      "8": 25,
+      "9": 6
+    },
+    "path_count": {
+      "3": 33,
+      "4": 36,
+      "5": 31
+    },
+    "renderer_variant": {
+      "0": 36,
+      "1": 30,
+      "2": 34
+    },
+    "required_total": {
+      "10": 7,
+      "11": 2,
+      "12": 1,
+      "3": 1,
+      "4": 9,
+      "5": 16,
+      "6": 25,
+      "7": 15,
+      "8": 18,
+      "9": 6
+    },
+    "synchronization_tolerance": {
+      "0": 41,
+      "1": 30,
+      "2": 29
+    },
+    "transit_delay": {
+      "1": 73,
+      "2": 85,
+      "3": 77,
+      "4": 78,
+      "5": 85
+    },
+    "usable_path_count": {
+      "2": 63,
+      "3": 27,
+      "4": 10
+    }
+  },
+  "schema_distribution": {
+    "convergence-v1": 100
+  },
+  "source_target_vocabulary_overlap": {
+    "episodes_with_overlap": 0,
+    "overlapping_tokens": {}
+  },
+  "total_episode_count": 100,
+  "verifier_failures": 0
+}
